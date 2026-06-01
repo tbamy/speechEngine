@@ -1,0 +1,739 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A36164766359D35461936FD /* Pods_SpeechEngine.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4DDC0A7C87E02DDD7B189EAB /* Pods_SpeechEngine.framework */; };
+		DB805C7C4EB7AC2360CC347F /* Pods_SpeechEngine_SpeechEngineUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D84D871739DD7E88D37577AD /* Pods_SpeechEngine_SpeechEngineUITests.framework */; };
+		F6484C1BE5A470D1052C5D6D /* Pods_SpeechEngineTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 746248686DC6865FE050EF2C /* Pods_SpeechEngineTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A6EC74252F14D2F200ECCF52 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A6EC74062F14D2EF00ECCF52 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6EC740D2F14D2EF00ECCF52;
+			remoteInfo = SpeechEngine;
+		};
+		A6EC742F2F14D2F200ECCF52 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A6EC74062F14D2EF00ECCF52 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6EC740D2F14D2EF00ECCF52;
+			remoteInfo = SpeechEngine;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0D2DDA678E5817100767BDB4 /* Pods-SpeechEngine.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SpeechEngine.release.xcconfig"; path = "Target Support Files/Pods-SpeechEngine/Pods-SpeechEngine.release.xcconfig"; sourceTree = "<group>"; };
+		4DDC0A7C87E02DDD7B189EAB /* Pods_SpeechEngine.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SpeechEngine.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DF39162BD829B56BD26DA3B /* Pods-SpeechEngine-SpeechEngineUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SpeechEngine-SpeechEngineUITests.debug.xcconfig"; path = "Target Support Files/Pods-SpeechEngine-SpeechEngineUITests/Pods-SpeechEngine-SpeechEngineUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		5B2FC8EC04189708250AA804 /* Pods-SpeechEngineTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SpeechEngineTests.release.xcconfig"; path = "Target Support Files/Pods-SpeechEngineTests/Pods-SpeechEngineTests.release.xcconfig"; sourceTree = "<group>"; };
+		746248686DC6865FE050EF2C /* Pods_SpeechEngineTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SpeechEngineTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		77DA2786B44C476554A7B44E /* Pods-SpeechEngineTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SpeechEngineTests.debug.xcconfig"; path = "Target Support Files/Pods-SpeechEngineTests/Pods-SpeechEngineTests.debug.xcconfig"; sourceTree = "<group>"; };
+		A6EC740E2F14D2EF00ECCF52 /* SpeechEngine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpeechEngine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A6EC74242F14D2F200ECCF52 /* SpeechEngineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SpeechEngineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A6EC742E2F14D2F200ECCF52 /* SpeechEngineUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SpeechEngineUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D6852DA606D4902850F8B699 /* Pods-SpeechEngine.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SpeechEngine.debug.xcconfig"; path = "Target Support Files/Pods-SpeechEngine/Pods-SpeechEngine.debug.xcconfig"; sourceTree = "<group>"; };
+		D84D871739DD7E88D37577AD /* Pods_SpeechEngine_SpeechEngineUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SpeechEngine_SpeechEngineUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6CFD59CAE771B35F6E2BF3C /* Pods-SpeechEngine-SpeechEngineUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SpeechEngine-SpeechEngineUITests.release.xcconfig"; path = "Target Support Files/Pods-SpeechEngine-SpeechEngineUITests/Pods-SpeechEngine-SpeechEngineUITests.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A6EC74362F14D2F200ECCF52 /* Exceptions for "SpeechEngine" folder in "SpeechEngine" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A6EC740D2F14D2EF00ECCF52 /* SpeechEngine */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A6EC74102F14D2EF00ECCF52 /* SpeechEngine */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A6EC74362F14D2F200ECCF52 /* Exceptions for "SpeechEngine" folder in "SpeechEngine" target */,
+			);
+			path = SpeechEngine;
+			sourceTree = "<group>";
+		};
+		A6EC74272F14D2F200ECCF52 /* SpeechEngineTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SpeechEngineTests;
+			sourceTree = "<group>";
+		};
+		A6EC74312F14D2F200ECCF52 /* SpeechEngineUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SpeechEngineUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A6EC740B2F14D2EF00ECCF52 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A36164766359D35461936FD /* Pods_SpeechEngine.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6EC74212F14D2F200ECCF52 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6484C1BE5A470D1052C5D6D /* Pods_SpeechEngineTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6EC742B2F14D2F200ECCF52 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB805C7C4EB7AC2360CC347F /* Pods_SpeechEngine_SpeechEngineUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2A389F616ACAE87519296ADC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4DDC0A7C87E02DDD7B189EAB /* Pods_SpeechEngine.framework */,
+				D84D871739DD7E88D37577AD /* Pods_SpeechEngine_SpeechEngineUITests.framework */,
+				746248686DC6865FE050EF2C /* Pods_SpeechEngineTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4D49BC8539179E8101C478A7 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D6852DA606D4902850F8B699 /* Pods-SpeechEngine.debug.xcconfig */,
+				0D2DDA678E5817100767BDB4 /* Pods-SpeechEngine.release.xcconfig */,
+				4DF39162BD829B56BD26DA3B /* Pods-SpeechEngine-SpeechEngineUITests.debug.xcconfig */,
+				E6CFD59CAE771B35F6E2BF3C /* Pods-SpeechEngine-SpeechEngineUITests.release.xcconfig */,
+				77DA2786B44C476554A7B44E /* Pods-SpeechEngineTests.debug.xcconfig */,
+				5B2FC8EC04189708250AA804 /* Pods-SpeechEngineTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A6EC74052F14D2EF00ECCF52 = {
+			isa = PBXGroup;
+			children = (
+				A6EC74102F14D2EF00ECCF52 /* SpeechEngine */,
+				A6EC74272F14D2F200ECCF52 /* SpeechEngineTests */,
+				A6EC74312F14D2F200ECCF52 /* SpeechEngineUITests */,
+				A6EC740F2F14D2EF00ECCF52 /* Products */,
+				4D49BC8539179E8101C478A7 /* Pods */,
+				2A389F616ACAE87519296ADC /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		A6EC740F2F14D2EF00ECCF52 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A6EC740E2F14D2EF00ECCF52 /* SpeechEngine.app */,
+				A6EC74242F14D2F200ECCF52 /* SpeechEngineTests.xctest */,
+				A6EC742E2F14D2F200ECCF52 /* SpeechEngineUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A6EC740D2F14D2EF00ECCF52 /* SpeechEngine */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A6EC74372F14D2F200ECCF52 /* Build configuration list for PBXNativeTarget "SpeechEngine" */;
+			buildPhases = (
+				1DECE95622A386850C33BED3 /* [CP] Check Pods Manifest.lock */,
+				A6EC740A2F14D2EF00ECCF52 /* Sources */,
+				A6EC740B2F14D2EF00ECCF52 /* Frameworks */,
+				A6EC740C2F14D2EF00ECCF52 /* Resources */,
+				730834AEA411380D90CBCDD9 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A6EC74102F14D2EF00ECCF52 /* SpeechEngine */,
+			);
+			name = SpeechEngine;
+			productName = SpeechEngine;
+			productReference = A6EC740E2F14D2EF00ECCF52 /* SpeechEngine.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A6EC74232F14D2F200ECCF52 /* SpeechEngineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A6EC743C2F14D2F200ECCF52 /* Build configuration list for PBXNativeTarget "SpeechEngineTests" */;
+			buildPhases = (
+				22840CDB7EF6F380858A7076 /* [CP] Check Pods Manifest.lock */,
+				A6EC74202F14D2F200ECCF52 /* Sources */,
+				A6EC74212F14D2F200ECCF52 /* Frameworks */,
+				A6EC74222F14D2F200ECCF52 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6EC74262F14D2F200ECCF52 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A6EC74272F14D2F200ECCF52 /* SpeechEngineTests */,
+			);
+			name = SpeechEngineTests;
+			productName = SpeechEngineTests;
+			productReference = A6EC74242F14D2F200ECCF52 /* SpeechEngineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A6EC742D2F14D2F200ECCF52 /* SpeechEngineUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A6EC743F2F14D2F200ECCF52 /* Build configuration list for PBXNativeTarget "SpeechEngineUITests" */;
+			buildPhases = (
+				EEBAB0BE465459213A335957 /* [CP] Check Pods Manifest.lock */,
+				A6EC742A2F14D2F200ECCF52 /* Sources */,
+				A6EC742B2F14D2F200ECCF52 /* Frameworks */,
+				A6EC742C2F14D2F200ECCF52 /* Resources */,
+				2BC0B5E1FF92C9B7A8D04B29 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6EC74302F14D2F200ECCF52 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A6EC74312F14D2F200ECCF52 /* SpeechEngineUITests */,
+			);
+			name = SpeechEngineUITests;
+			productName = SpeechEngineUITests;
+			productReference = A6EC742E2F14D2F200ECCF52 /* SpeechEngineUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A6EC74062F14D2EF00ECCF52 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					A6EC740D2F14D2EF00ECCF52 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					A6EC74232F14D2F200ECCF52 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = A6EC740D2F14D2EF00ECCF52;
+					};
+					A6EC742D2F14D2F200ECCF52 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = A6EC740D2F14D2EF00ECCF52;
+					};
+				};
+			};
+			buildConfigurationList = A6EC74092F14D2EF00ECCF52 /* Build configuration list for PBXProject "SpeechEngine" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A6EC74052F14D2EF00ECCF52;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A6EC740F2F14D2EF00ECCF52 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A6EC740D2F14D2EF00ECCF52 /* SpeechEngine */,
+				A6EC74232F14D2F200ECCF52 /* SpeechEngineTests */,
+				A6EC742D2F14D2F200ECCF52 /* SpeechEngineUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A6EC740C2F14D2EF00ECCF52 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6EC74222F14D2F200ECCF52 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6EC742C2F14D2F200ECCF52 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1DECE95622A386850C33BED3 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SpeechEngine-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		22840CDB7EF6F380858A7076 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SpeechEngineTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		2BC0B5E1FF92C9B7A8D04B29 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SpeechEngine-SpeechEngineUITests/Pods-SpeechEngine-SpeechEngineUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SpeechEngine-SpeechEngineUITests/Pods-SpeechEngine-SpeechEngineUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SpeechEngine-SpeechEngineUITests/Pods-SpeechEngine-SpeechEngineUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		730834AEA411380D90CBCDD9 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SpeechEngine/Pods-SpeechEngine-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-SpeechEngine/Pods-SpeechEngine-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SpeechEngine/Pods-SpeechEngine-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		EEBAB0BE465459213A335957 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SpeechEngine-SpeechEngineUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A6EC740A2F14D2EF00ECCF52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6EC74202F14D2F200ECCF52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6EC742A2F14D2F200ECCF52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A6EC74262F14D2F200ECCF52 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6EC740D2F14D2EF00ECCF52 /* SpeechEngine */;
+			targetProxy = A6EC74252F14D2F200ECCF52 /* PBXContainerItemProxy */;
+		};
+		A6EC74302F14D2F200ECCF52 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6EC740D2F14D2EF00ECCF52 /* SpeechEngine */;
+			targetProxy = A6EC742F2F14D2F200ECCF52 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A6EC74382F14D2F200ECCF52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D6852DA606D4902850F8B699 /* Pods-SpeechEngine.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2X3R3Z358K;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SpeechEngine/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need access to the microphone to hear you";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "We need to transcribe your voice to phonemes";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tbam.SpeechEngine;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A6EC74392F14D2F200ECCF52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0D2DDA678E5817100767BDB4 /* Pods-SpeechEngine.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2X3R3Z358K;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SpeechEngine/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "We need access to the microphone to hear you";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "We need to transcribe your voice to phonemes";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tbam.SpeechEngine;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A6EC743A2F14D2F200ECCF52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2X3R3Z358K;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A6EC743B2F14D2F200ECCF52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2X3R3Z358K;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A6EC743D2F14D2F200ECCF52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 77DA2786B44C476554A7B44E /* Pods-SpeechEngineTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2X3R3Z358K;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tbam.SpeechEngineTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SpeechEngine.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SpeechEngine";
+			};
+			name = Debug;
+		};
+		A6EC743E2F14D2F200ECCF52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5B2FC8EC04189708250AA804 /* Pods-SpeechEngineTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2X3R3Z358K;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tbam.SpeechEngineTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SpeechEngine.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SpeechEngine";
+			};
+			name = Release;
+		};
+		A6EC74402F14D2F200ECCF52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4DF39162BD829B56BD26DA3B /* Pods-SpeechEngine-SpeechEngineUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2X3R3Z358K;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tbam.SpeechEngineUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SpeechEngine;
+			};
+			name = Debug;
+		};
+		A6EC74412F14D2F200ECCF52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E6CFD59CAE771B35F6E2BF3C /* Pods-SpeechEngine-SpeechEngineUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2X3R3Z358K;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tbam.SpeechEngineUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SpeechEngine;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A6EC74092F14D2EF00ECCF52 /* Build configuration list for PBXProject "SpeechEngine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6EC743A2F14D2F200ECCF52 /* Debug */,
+				A6EC743B2F14D2F200ECCF52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A6EC74372F14D2F200ECCF52 /* Build configuration list for PBXNativeTarget "SpeechEngine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6EC74382F14D2F200ECCF52 /* Debug */,
+				A6EC74392F14D2F200ECCF52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A6EC743C2F14D2F200ECCF52 /* Build configuration list for PBXNativeTarget "SpeechEngineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6EC743D2F14D2F200ECCF52 /* Debug */,
+				A6EC743E2F14D2F200ECCF52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A6EC743F2F14D2F200ECCF52 /* Build configuration list for PBXNativeTarget "SpeechEngineUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6EC74402F14D2F200ECCF52 /* Debug */,
+				A6EC74412F14D2F200ECCF52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A6EC74062F14D2EF00ECCF52 /* Project object */;
+}
