@@ -1,0 +1,16 @@
+PODS:
+  - MicrosoftCognitiveServicesSpeech-iOS (1.47.0)
+
+DEPENDENCIES:
+  - MicrosoftCognitiveServicesSpeech-iOS
+
+SPEC REPOS:
+  trunk:
+    - MicrosoftCognitiveServicesSpeech-iOS
+
+SPEC CHECKSUMS:
+  MicrosoftCognitiveServicesSpeech-iOS: c5f34dacbd69f7a28218c206aae757f5e2598606
+
+PODFILE CHECKSUM: e0618fa0d15ddae2100ee096651884e3eb5151e9
+
+COCOAPODS: 1.16.2
